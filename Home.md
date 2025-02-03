@@ -4,7 +4,6 @@ Cada vez que abras tu proyecto, sigue estos pasos para asegurarte de estar actua
 
 ## 1️⃣ Abrir la terminal y verificar que estás en `master`
 
-git branch
 
 ## 2️⃣ Cambiar a la rama master (si no estás en ella)
 
