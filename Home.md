@@ -36,11 +36,13 @@ Si quieres agregar solo un archivo específico:
 
 git add nombre-del-archivo
 
-## 8️⃣ Hacer un commit con un mensaje descriptivo
+Para mas facilidad, click en el simbolo  + en el visual studio code
 
-git commit -m "Descripción breve de los cambios"
+## 8️⃣ Hacer un commit con el id de la tarea y el titulo
+
+git commit -m "id de la tarea y el titulo"
 
 ## 9️⃣ Enviar la rama al repositorio remoto
 
-git push origin nombre-de-la-rama
+git push 
 
