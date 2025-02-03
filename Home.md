@@ -46,3 +46,17 @@ git commit -m "id de la tarea y el titulo"
 
 git push 
 
+## 9️⃣ Dirigirse al github y en mi proyecto clikear compare  & pull request
+
+## 9️⃣ Merge pull request
+
+## 9️⃣cambiar de rama en visual
+
+git checkout master
+
+## 9️⃣ actualizar los cambios
+
+git pull origin master
+
+
+
