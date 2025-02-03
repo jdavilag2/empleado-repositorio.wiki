@@ -9,18 +9,16 @@ Cada vez que abras tu proyecto, sigue estos pasos para asegurarte de estar actua
 
 git checkout master
 
-## 3️⃣ Obtener los últimos cambios de master
+## 2️⃣ Crear una nueva rama de trabajo en github
 
-git pull origin master
 
-## 4️⃣ Crear o cambiar a la rama en la que trabajarás
-Si la rama ya existe, cámbiate a ella:
+## 3️⃣ Obtener los últimos cambios de master (incluidas la nueva rama ya creada)
+
+git pull
+
+## 4️⃣ Cambiar a la rama en la que trabajarás
 
 git checkout nombre-de-la-rama
-
-Si la rama no existe, créala y cámbiate a ella:
-
-git checkout -b nombre-de-la-rama
 
 ## 5️⃣ Trabajar en los cambios de código
 Realiza las modificaciones necesarias en tu código.
