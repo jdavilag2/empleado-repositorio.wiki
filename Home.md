@@ -6,7 +6,3 @@ Cada vez que abras tu proyecto, sigue estos pasos para asegurarte de estar actua
 ```bash
 git branch
 
-
-## 1️⃣ Abrir la terminal y verificar que estás en `master`
-```bash
-git branch
