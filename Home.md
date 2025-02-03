@@ -7,4 +7,6 @@ Cada vez que abras tu proyecto, sigue estos pasos para asegurarte de estar actua
 git branch
 
 
-## 2️⃣ Cambiar a la rama master (si no estás en ella)
+## 1️⃣ Abrir la terminal y verificar que estás en `master`
+```bash
+git branch
