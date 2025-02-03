@@ -6,7 +6,5 @@ Cada vez que abras tu proyecto, sigue estos pasos para asegurarte de estar actua
 ```bash
 git branch
 
-Cambiar a la rama master (si no estás en ella)
 
-git checkout master
-
+## 2️⃣ Cambiar a la rama master (si no estás en ella)
